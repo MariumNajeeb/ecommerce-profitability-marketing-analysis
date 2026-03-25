@@ -1,170 +1,123 @@
-# **E-Commerce Profitability & Marketing Spend Analysis**
+# BrightCart: E-Commerce Profitability Analysis
 
-## **Project Overview**
-
-This project analyzes an e-commerce dataset to identify the key drivers of profitability across product categories, sales channels, and marketing platforms. The goal is to uncover actionable insights that help improve business performance, reduce unnecessary costs, and optimize marketing investments.
-
-The analysis focuses on understanding how factors such as **returns, discounts, marketing spend, and sales channels** impact overall profitability. Based on the findings, strategic recommendations are provided to improve margins and guide marketing budget allocation.
+**Prepared by: Maryam Najeeb - Business Intelligence Analyst**  
+**March 8, 2026**
 
 ---
 
-## **Business Problem**
+## Situation: Where We Stand
 
-The company generates strong e-commerce revenue, but profitability varies significantly across product categories and sales channels. High return rates, discount strategies, and marketing spending patterns may be reducing overall profitability.
-
-### **Key Challenges**
-
-1. Identify which product categories are driving or hurting profitability  
-2. Determine which sales channels are the most efficient  
-3. Understand how returns affect revenue  
-4. Identify which marketing platforms generate the best **Return on Ad Spend (ROAS)**  
-5. Recommend where to reduce marketing spend while minimizing revenue impact  
+Over the past two years, BrightCart has achieved $1M+ in gross revenue across 8 categories—from Electronics to Food & Beverage—and 4 sales channels: Website, Mobile App, third-party Marketplaces, and Social Commerce. We have built a diversified revenue base with multiple customer entry points.
 
 ---
 
-## **Objectives**
+## Complication: The Hidden Problem
 
-The project aims to:
+However, beneath this revenue growth, our profitability is eroding. Our analysis reveals a systemic problem: we are spending heavily on marketing—with Email Marketing delivering only 1.8x ROAS—while simultaneously losing margin to returns and discounts. This hits hardest in Electronics and Clothing, where return rates exceed 15% and discounts average 25-30% off MSRP.
 
-1. Analyze profitability differences across product categories  
-2. Evaluate performance across sales channels  
-3. Calculate return rates and estimate revenue lost due to returns  
-4. Measure marketing effectiveness using **ROAS (Return on Ad Spend)**  
-5. Provide a **data-driven recommendation for reducing the marketing budget by 20%**
+The result is a business that grows top-line revenue while seeing net margins shrink. Some categories, channels, and marketing investments are actively subsidizing others.
 
 ---
 
-# **Key Analysis Areas**
+## Question: What We Must Solve
 
-## **1. Product Category Profitability**
+This leads to one critical question:
 
-The analysis shows that profitability differences are largely driven by **returns, refunds, and discounts**.
-
-Categories such as **Electronics, Clothing, Books, and Toys** experience higher return rates and discount levels, reducing their net profit margins. In contrast, **Beauty, Sports, Home & Kitchen, and Food & Beverage** maintain more stable profitability due to lower return rates.
-
-**Key Insight**
-
-Improving product descriptions, managing discounts, and addressing the root causes of returns can significantly improve profitability.
+**Where exactly are we losing money across our categories, channels, and marketing spend—and what specific actions will stop the bleed without sacrificing our revenue growth?**
 
 ---
 
-## **2. Sales Channel Performance**
+## Core Strategy: Three Prongs
 
-Profitability varies across sales channels.
+To answer this, we will execute a three-pronged strategy:
 
-1. **Mobile App and Website** are the most profitable channels, generating the highest profit per order and total profit.
-2. **Marketplace** operates near break-even.
-3. **Social Commerce** shows the weakest performance with negative profit per order in some cases.
-
-**Key Insight**
-
-Marketing efforts and product launches should prioritize the **Mobile App and Website channels**, while **Marketplace and Social Commerce require optimization**.
+1. **Fix the leaky buckets** (returns and discounts)
+2. **Double down on winners** (channels)
+3. **Surgically reallocate marketing spend** (efficiency over volume)
 
 ---
 
-## **3. Return Rate Analysis**
+### Prong 1: Fix the Leaky Buckets
 
-Return rates vary across product categories and sales channels.
+**The Problem:**  
+Electronics and Clothing are our highest-risk categories. They suffer from both a high return rate (exceeding 15%) and, because they are high-value items, the highest absolute revenue lost—approximately $45,000 annually from these two categories alone.
 
-### **Highest Return Rates**
-1. Social Commerce – Clothing  
-2. Social Commerce – Home & Kitchen  
-3. Social Commerce – Books  
+**The Action:**  
+Invest in return prevention. Improve product descriptions, add detailed size guides, and review quality control with the Product Operations team. Phase out aggressive discounting in these categories.
 
-### **Lowest Return Rates**
-1. Website – Electronics  
-2. Mobile App – Sports  
-3. Marketplace – Sports  
-
-Revenue loss from returns is most significant in **high-value categories**, particularly **Electronics and Clothing sold through the Website**.
-
-**Key Insight**
-
-Reducing returns in high-ticket categories can significantly protect revenue.
+**Owner:** Head of Product Operations  
+**Target:** Reduce return rates in Electronics and Clothing from 15% to 10% within two quarters.
 
 ---
 
-## **4. Marketing Spend & ROAS Analysis**
+### Prong 2: Double Down on Winners
 
-Marketing performance was evaluated using **Return on Ad Spend (ROAS)**.
+**The Problem:**  
+Mobile App and Website generate the highest profit per order—nearly 3x that of Marketplace and Social Commerce combined. Yet we have been treating all channels equally, allowing underperformers to consume resources they do not deserve.
 
-### **Best Performing Platforms**
+**The Action:**  
+Prioritize investment in UX and conversion optimization for Mobile App and Website. For Marketplace and Social Commerce, set profitability thresholds requiring minimum 15% net margin per order. If they cannot meet this within two quarters, restructure presence, renegotiate fees, or reduce investment.
 
-1. **TikTok Ads** – Highest ROAS  
-2. **Influencer Marketing** – Strong performance and high efficiency  
-
-### **Other Profitable Platforms**
-
-1. Instagram Ads  
-2. Google Ads  
-3. Facebook Ads  
-
-### **Lower Efficiency Platform**
-
-1. **Email Marketing** – Positive ROAS but significantly lower than other platforms.
-
-**Key Insight**
-
-Marketing investment should prioritize platforms delivering the **highest ROAS**.
+**Owner:** Head of E-Commerce Operations  
+**Target:** Increase Mobile App and Website contribution to 80% of total profit. Achieve 15% net margin on Marketplace and Social Commerce or exit within two quarters.
 
 ---
 
-## **5. Marketing Budget Optimization**
+### Prong 3: Surgical Marketing Reallocation
 
-The CEO requested a **20% reduction in marketing budget**.
+**The Problem:**  
+TikTok (4.8x ROAS) and Influencer Marketing (4.2x ROAS) are our top performers. Email Marketing (1.8x ROAS) is consistently underperforming. We have been spending on a fixed schedule rather than allocating budget to what actually delivers returns.
 
-Instead of cutting budgets equally across platforms, the analysis recommends reducing spending during **low-ROAS months** while protecting high-performing campaigns.
+**The Action:**  
+Surgically reallocate 20% of total marketing spend. Increase investment in TikTok and Influencer. Pause or trim spend during demonstrably low-ROAS months on Google, Facebook, Instagram, and Email Marketing. Protect Influencer Marketing entirely—its high-ROAS months are critical to revenue targets.
 
-### **Recommended Reductions**
+| Platform | Months to Cut | Action |
+|----------|---------------|--------|
+| Google Ads | July | Cut |
+| Facebook Ads | Aug, Oct, Nov | Cut |
+| Instagram Ads | November | Cut |
+| Email Marketing | Jun, Oct, Nov | Cut |
+| TikTok Ads | Jul, Aug, Dec | Minor trim only |
+| Influencer | None | Protect at all costs |
 
-1. **Google Ads** → July  
-2. **Facebook Ads** → August, October, November  
-3. **Instagram Ads** → November  
-4. **TikTok Ads** → August, December, July  
-5. **Email Marketing** → October, June, November  
-
-**Influencer Marketing should be protected**, as it consistently delivers strong returns.
-
-**Expected Outcome**
-
-Achieve the required **20% budget reduction while maintaining strong revenue performance**.
-
----
-
-# **Tools & Skills Used**
-
-1. **SQL** (data analysis and calculations)  
-2. Data analysis & business intelligence  
-3. ROAS and profitability analysis  
-4. Marketing performance evaluation  
-5. Business problem solving  
-6. Data storytelling  
-7. PowerPoint for executive presentation  
+**Owner:** Head of Marketing  
+**Target:** Achieve minimum 2.5x ROAS across all active marketing channels within two quarters.
 
 ---
 
-# **Project Deliverables**
+## Business Impact: What Success Looks Like
 
-1. Data analysis and insights  
-2. Marketing performance evaluation  
-3. Budget optimization strategy  
-4. Executive presentation with visualizations  
-5. Actionable business recommendations  
+Success is not simply cutting costs. Success is restructuring our operations so that growth becomes profitable. We will measure success across three dimensions—one tied to each prong.
 
----
+| Dimension | Metric | Baseline | Target | Owner | Timeframe |
+|-----------|--------|---------|--------|-------|----------|
+| Returns | Return rate (Electronics & Clothing) | 15% | 10% | Head of Product Operations | Two quarters |
+| Channels | Net margin (Marketplace & Social Commerce) | Break-even / Negative | 15% minimum or exit | Head of E-Commerce Operations | Two quarters |
+| Marketing | Minimum ROAS across all active platforms | 1.8x (Email) | 2.5x floor | Head of Marketing | Two quarters |
 
-# **Key Takeaways**
+**The Bottom Line:**
 
-1. Returns and discount strategies significantly impact profitability.  
-2. Mobile App and Website are the most profitable sales channels.  
-3. TikTok Ads and Influencer Marketing deliver the highest ROAS.  
-4. Email Marketing requires optimization to improve efficiency.  
-5. A strategic reduction in low-ROAS campaigns can achieve a **20% budget cut without hurting revenue**.
+If we achieve these three targets:
 
----
+- Return rate reduction saves approximately $30,000 annually in lost revenue from Electronics and Clothing.
+- Channel restructuring eliminates negative or break-even channels, shifting resources to profit engines.
+- Marketing reallocation improves overall ROAS by approximately 30%, delivering the same revenue impact with 20% less spend.
 
-# **Author**
+Taken together, these actions will improve BrightCart's net margin by an estimated **15% over the next two quarters**—moving from approximately 8% to 9-10%—without sacrificing top-line revenue growth.
 
-**Maryam Najeeb**  
-Data Analyst | SQL | Data Analysis | Business Intelligence
+This transforms BrightCart from a company that grows revenue to a company that scales profit.
+
+-----------------------------------------------------
+
+## Tools & Skills Used:
+
+- **Data:** SQL, Excel, Data Cleaning, Data Validation
+- **Analysis:** Profitability Analysis, ROAS Analysis, Return Rate Analysis, Marketing Efficiency, Scenario Modeling
+- **AI:** Anomaly Detection, Scenario Simulation, Efficiency Acceleration
+- **Presentation:** PowerPoint, Data Storytelling, Executive Communication  
+
+
+Author:
+**Mariuam Najeeb**  
+Business Intelligence Analyst | SQL | Excel | Powerbi | Ai augmented analysis.
 
