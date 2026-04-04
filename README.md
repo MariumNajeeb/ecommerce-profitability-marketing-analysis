@@ -48,8 +48,7 @@ Electronics and Clothing are our highest-risk categories. They suffer from both 
 
 **The Action:**  
 Invest in return prevention. Improve product descriptions, add detailed size guides, and review quality control with the Product Operations team. Phase out aggressive discounting in these categories.
-
-**Owner:** Head of Product Operations  
+  
 **Target:** Reduce return rates in Electronics and Clothing from 15% to 10% within two quarters.
 
 ---
@@ -62,7 +61,6 @@ Mobile App and Website generate the highest profit per order—nearly 3x that of
 **The Action:**  
 Prioritize investment in UX and conversion optimization for Mobile App and Website. For Marketplace and Social Commerce, set profitability thresholds requiring minimum 15% net margin per order. If they cannot meet this within two quarters, restructure presence, renegotiate fees, or reduce investment.
 
-**Owner:** Head of E-Commerce Operations  
 **Target:** Increase Mobile App and Website contribution to 80% of total profit. Achieve 15% net margin on Marketplace and Social Commerce or exit within two quarters.
 
 
@@ -86,7 +84,6 @@ Surgically reallocate 20% of total marketing spend. Increase investment in TikTo
 | TikTok Ads | Jul, Aug, Dec | Minor trim only |
 | Influencer | None | Protect at all costs |
 
-**Owner:** Head of Marketing  
 **Target:** Achieve minimum 2.5x ROAS across all active marketing channels within two quarters.
 
 
