@@ -1,9 +1,9 @@
 # BrightCart: E-Commerce Profitability Analysis
 
-**Prepared by: Maryam Najeeb - Business Intelligence Analyst**  
+**Prepared by: Marium Najeeb - Business Intelligence Analyst**  
 **May 13, 2026**
 
-# BrightCart E‑Commerce Profitability Dashboard
+
 
 ## Project Overview
 
